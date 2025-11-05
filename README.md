@@ -1,14 +1,23 @@
-# ALX Listing App 03 - Responsive Booking Detail Page
+# ALX Listing App 04 - API Integration for All Pages
 
-A responsive booking detail page with user input forms and payment processing interface, built with Next.js and Tailwind CSS.
+A fully integrated Airbnb clone with dynamic API integration for property listings, details, bookings, and reviews. Built with Next.js, TypeScript, and Tailwind CSS.
 
 ## 🚀 Features
+
+### API Integration
+- **Dynamic Property Listings**: Fetches properties from `/api/properties` endpoint
+- **Property Details**: Loads individual property data from `/api/properties/:id`
+- **Booking Submission**: Posts booking data to `/api/bookings` endpoint
+- **Reviews Integration**: Fetches property reviews from `/api/properties/:id/reviews`
+- **Loading States**: Animated loading indicators for all API calls
+- **Error Handling**: Comprehensive error handling with retry functionality
 
 ### Booking Form
 - **Contact Details**: First name, last name, email, and phone number inputs
 - **Payment Information**: Card number, expiration date, and CVV fields
 - **Billing Address**: Complete address form with street, city, state, zip, and country
-- **Form Validation**: Client-side validation with TypeScript interfaces
+- **API Submission**: Form data submitted to backend API with validation
+- **Success/Error Messages**: Real-time feedback for form submissions
 - **Responsive Design**: Mobile-first approach with Tailwind CSS
 
 ### Order Summary
